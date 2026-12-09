@@ -1,0 +1,62 @@
+Hundreds of stones on Japan's coast carry one warning: do not build below this line.
+CLIP: ocean coast cliff
+VISUAL: ancient stone tablet carved with Japanese characters on a hillside above the ocean, dramatic dawn light
+
+In 1896, a giant tsunami struck Japan's northeast coast.
+STAMP: 1896
+VISUAL: huge wave crashing into a small Japanese fishing village, old woodblock print style, dramatic
+
+It killed more than twenty thousand people.
+BLOCK: 20,000+ LIVES
+VISUAL: ruined coastal village after a flood, debris and mud, somber dawn light
+
+Whole villages simply vanished.
+VISUAL: empty coastline where a village once stood, only foundations and mist, melancholy
+
+In 1933, another one hit.
+STAMP: 1933
+VISUAL: second giant wave approaching a Japanese coastline, dark storm sky, old photograph style
+
+Survivors began carving warnings into stone for their grandchildren.
+VISUAL: villagers in 1930s clothes carving characters into a large stone with hammers, hillside, warm light
+
+They marked the highest point the water had ever reached.
+VISUAL: stone marker on a hillside with the ocean far below and a clear line marked on the slope
+
+It sounded pointless. The sea stayed calm for decades.
+CLIP: calm sea sunrise
+VISUAL: peaceful calm blue ocean beside a quiet fishing village, golden hour
+
+Fishing was easier near the shore, and memories fade.
+VISUAL: fishing boats and nets beside a Japanese harbor, sunny day
+
+Many homes crept back toward the water anyway.
+VISUAL: rows of houses built close to the shoreline of a Japanese fishing town, sunny day
+
+Then, in 2011, a monster tsunami arrived.
+STAMP: MARCH 11, 2011
+CLIP: huge ocean waves storm
+VISUAL: massive dark wave surging over a coastal town, dramatic, cinematic
+
+It swept through towns built below the lines.
+VISUAL: floodwater rushing between houses in a coastal Japanese town, debris, dark sky
+
+In the village of Aneyoshi, the wave stopped near the stone.
+VISUAL: floodwater stopping just below a stone marker on a hillside, houses safe above, dramatic
+
+The homes above it were spared.
+BLOCK: HOMES ABOVE SURVIVED
+CLIP: japanese village mountain
+VISUAL: small Japanese houses on a green hillside above a calm bay, sunrise, hopeful mood
+
+The stone worked because it recorded how high real waves had climbed.
+VISUAL: close-up of weathered stone carved with old characters, moss, soft light
+
+No power. No sirens. No computers.
+VISUAL: dark silent coastal village at night with a single stone marker lit by moonlight
+
+Just memory, carved in rock.
+VISUAL: hand tracing carved characters on an old stone, warm light, macro shot
+
+The best warning system was a stone that could wait for decades.
+VISUAL: lone stone marker on a hilltop at sunset overlooking the ocean, heroic mood
