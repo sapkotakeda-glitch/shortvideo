@@ -7,6 +7,9 @@ on:
         description: "Paste the complete Claude story. Separate scenes with blank lines; use VISUAL:, CLIP:, STAMP:, BLOCK: tags when needed."
         required: true
         type: string
+  push:
+    paths:
+      - "scripts/story_submitted.txt"
 
 permissions:
   contents: read
@@ -37,6 +40,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Save submitted story
+        if: github.event_name == 'workflow_dispatch'
         env:
           STORY_TEXT: ${{ inputs.story_text }}
         run: |
@@ -49,7 +53,7 @@ jobs:
               raise SystemExit("No story was submitted.")
           path = Path("scripts/story_submitted.txt")
           path.parent.mkdir(parents=True, exist_ok=True)
-          path.write_text(story + "\n", encoding="utf-8")
+          path.write_text(story + "\\n", encoding="utf-8")
           print(f"Saved story: {path} ({len(story)} characters)")
           PY
 
