@@ -1,0 +1,44 @@
+
+Your Entire Life's Savings… STOLEN Overnight?!
+
+Not a family's bank account. The target was an entire country's money — Bangladesh's central bank reserves.
+
+CLIP: cinematic footage of a financial district at night, skyscrapers and a bank exterior
+BLOCK: $81 MILLION STOLEN OVERNIGHT?!
+
+In 2016, hackers secretly infiltrated Bangladesh Bank's computer network. They weren't looking for cash in a vault. They were after billions of dollars held in the bank's accounts.
+
+STAMP: FEBRUARY 2016
+VISUAL: dark cinematic bank office, empty desks, glowing computer monitors, mysterious digital intrusion spreading through the network
+
+Investigators linked the operation to Lazarus Group, a hacking group attributed to North Korea. Their target was an account at the Federal Reserve Bank of New York.
+
+CLIP: New York Federal Reserve exterior, followed by close-up footage of computer screens
+BLOCK: THE LAZARUS GROUP
+
+Then came the heist. The hackers sent 35 fraudulent payment instructions through Bangladesh Bank's SWIFT-connected systems, attempting to move approximately 951 million dollars.
+
+STAMP: $951 MILLION TARGET
+VISUAL: dramatic digital world map connecting Dhaka and New York, multiple international money-transfer messages appearing on screen
+
+But something went wrong. Most of the requests were stopped. Four transfers succeeded, sending 81 million dollars to accounts in the Philippines.
+
+BLOCK: $81 MILLION ESCAPED
+CLIP: Manila city skyline, busy financial district, bank exterior
+VISUAL: animated money trail travelling from Bangladesh to the Philippines
+
+Another 20 million dollars was supposed to go to Sri Lanka. But a spelling mistake in the payment details helped stop that transfer.
+
+STAMP: ONE SPELLING MISTAKE
+VISUAL: close-up of a suspicious bank transfer document, the misspelled word FUNDATION highlighted in red
+BLOCK: A TINY TYPO. A $20 MILLION TRANSFER STOPPED.
+
+The stolen 81 million dollars was then moved through accounts and casino-related channels in the Philippines. Much of the money was never recovered.
+
+CLIP: casino floor, roulette tables, dramatic city nightlife
+VISUAL: digital money trail disappearing into a dark casino atmosphere
+
+US authorities later attributed the wider cybercrime campaign to North Korean hackers associated with Lazarus. Think about it: no guns, no broken doors, no masked robbers. Just computers, fake instructions, and 81 million dollars gone.
+
+VISUAL: lone computer monitor glowing in a dark room, global map fading away, cinematic slow zoom
+BLOCK: THE LAZARUS HEIST
